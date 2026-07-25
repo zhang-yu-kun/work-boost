@@ -3,8 +3,8 @@
 // DO NOT CHANGE IT MANUALLY!
 import React, { useState, useEffect, useRef } from 'react';
 import { useOutlet, history } from 'dumi';
-import { warning } from 'D:/demos/project/new/work-boost/node_modules/rc-util';
-import { SiteContext, type ISiteContext } from 'D:/demos/project/new/work-boost/node_modules/dumi/dist/client/theme-api/context.js';
+import { warning } from 'D:/demos/project/work-boost/node_modules/rc-util';
+import { SiteContext, type ISiteContext } from 'D:/demos/project/work-boost/node_modules/dumi/dist/client/theme-api/context.js';
 import { components } from '../meta/atoms';
 import { locales } from '../locales/config';
 
@@ -14,7 +14,7 @@ const entryExports = {
 };
 
 // Static content
-const pkg = {"name":"work-boost","description":"A React component library based on Ant Design 6","version":"1.0.0","license":"MIT","authors":["Evans"]};
+const pkg = {"name":"work-boost","description":"A React component library based on Ant Design 6","version":"0.6.0","license":"MIT","authors":["Evans"]};
 const historyType = "browser";
 const hostname = "";
 const themeConfig = {"footer":"© 2026 work-boost","prefersColor":{"default":"light","switch":true},"nprogress":true,"lastUpdated":true,"logo":false,"name":"work-boost","nav":[{"title":"指南","link":"/guide"},{"title":"关于","link":"/about"}],"socialLinks":{"github":"https://github.com/your-username/work-boost"},"search":true,"editLink":"https://github.com/your-username/work-boost/edit/master/docs/"};

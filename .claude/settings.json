@@ -6,9 +6,5 @@
         "mcp"
       ]
     }
-  },
-  "additionalWorkingDirectories": [
-    "d:\\demos\\project\\work-boost-lib",
-    "d:\\demos\\project\\work-boost"
-  ]
+  }
 }

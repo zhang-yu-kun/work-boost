@@ -3,21 +3,22 @@
   "version": "0.6.0",
   "description": "A React component library based on Ant Design 6",
   "license": "MIT",
-  "module": "dist/index.js",
-  "types": "dist/index.d.ts",
+  "module": "dist/esm/index.js",
+  "types": "dist/cjs/index.d.ts",
   "files": [
-    "dist"
+    "dist",
+    "compiled"
   ],
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/work-boost.es.js",
-      "require": "./dist/work-boost.cjs.js"
+      "types": "./dist/cjs/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
     },
     "./antd": {
-      "types": "./dist/antd.d.ts",
-      "import": "./dist/antd.es.js",
-      "require": "./dist/antd.cjs.js"
+      "types": "./dist/cjs/antd.d.ts",
+      "import": "./dist/esm/antd.js",
+      "require": "./dist/cjs/antd.js"
     }
   },
   "scripts": {
@@ -58,10 +59,8 @@
     ]
   },
   "dependencies": {
-    "antd": "^6.5.1",
-    "classnames": "^2.5.1",
-    "react": ">=18.0.0",
-    "react-dom": ">=18.0.0"
+    "@babel/runtime": "^7.26.0",
+    "classnames": "^2.5.1"
   },
   "devDependencies": {
     "@commitlint/cli": "^19.0.0",
@@ -91,6 +90,7 @@
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
+    "antd": ">=5.0.0",
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0"
   },
