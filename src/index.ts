@@ -1,8 +1,24 @@
-export { default as PubForm } from "./lib/PubForm";
-export { default as PubSearch } from "./lib/PubSearch";
-export { default as PubTable } from "./lib/PubTable";
-export { default as PubTitle } from "./lib/PubTitle";
-export { default as PubStepForm } from "./lib/PubStepForm";
-export { default as PubLayout } from "./lib/PubLayout";
-export { default as PubLoginForm } from "./lib/PubLoginForm";
-export { default as WorkThemeProvider } from "./common/Provider";
+// Work-Boost 组件库入口文件
+
+// 版本检查
+export { checkReactVersion, getReactVersion, isReact18Plus, isReact19Plus, getVersionCompatibility } from './utils/versionCheck';
+
+// 导出 Pub 组件（业务组件）
+export * from './Pub';
+
+// 导出类型定义
+export type {
+  PublicTableIF,
+  PublicFormIF,
+  PublicSearchIF,
+  PublicStepFormIF,
+  PublicLayoutIF,
+  PubLoginFormIF,
+  PubLoginFormRef,
+  PageIF,
+  RowIF,
+  HeaderIF,
+  OptionItemIF,
+  SignFieldItem,
+  signTy,
+} from './common/types';
