@@ -1,4 +1,3 @@
-import React from 'react';
 import PubTable from '..';
 
 const data = [

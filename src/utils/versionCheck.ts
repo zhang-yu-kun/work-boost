@@ -1,4 +1,5 @@
 // React 版本检查工具
+declare function require(id: string): any;
 
 /**
  * 检查 React 版本是否满足要求
