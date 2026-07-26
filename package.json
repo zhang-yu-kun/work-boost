@@ -1,6 +1,6 @@
 {
   "name": "work-boost",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "A React component library based on Ant Design 6",
   "license": "MIT",
   "exports": {
