@@ -14,7 +14,7 @@ group:
 
 ### 基础用法
 
-```jsx
+```jsx | pure
 import { PubSearch } from 'work-boost';
 import { Form, Input } from 'antd';
 
@@ -37,7 +37,7 @@ export default () => {
 
 ### 展开收起
 
-```jsx
+```jsx | pure
 import { PubSearch } from 'work-boost';
 import { Form, Input } from 'antd';
 

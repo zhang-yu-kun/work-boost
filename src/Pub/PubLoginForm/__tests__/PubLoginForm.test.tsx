@@ -65,7 +65,7 @@ const defaultProps: PubLoginFormIF = {
 };
 
 // 带 ref 的包装组件
-const TestFormWithRef = forwardRef<PubLoginFormRef, Partial<PubLoginFormIF>>((props, ref) => {
+const TestFormWithRef = forwardRef((props: any, ref: any) => {
   return <PubLoginForm {...defaultProps} {...props} ref={ref} />;
 });
 
@@ -259,7 +259,7 @@ describe("忘记密码", () => {
 // ==================== ref 方法 ====================
 describe("ref 暴露方法", () => {
   it("switchToLogin 切到登录面板", () => {
-    const ref = React.createRef<PubLoginFormRef>();
+    const ref = React.createRef();
     render(<TestFormWithRef ref={ref} />);
 
     // 先切到注册
@@ -272,7 +272,7 @@ describe("ref 暴露方法", () => {
   });
 
   it("switchToSignUp 切到注册面板", () => {
-    const ref = React.createRef<PubLoginFormRef>();
+    const ref = React.createRef();
     render(<TestFormWithRef ref={ref} />);
     expect(screen.getByText("登录")).toBeVisible();
 

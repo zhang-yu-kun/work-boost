@@ -14,7 +14,7 @@ group:
 
 ### 基础用法
 
-```jsx
+```jsx | pure
 import { PubStepForm } from 'work-boost';
 import { Form, Input } from 'antd';
 export default () => {

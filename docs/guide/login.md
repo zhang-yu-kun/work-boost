@@ -14,7 +14,7 @@ group:
 
 ### 基本用法
 
-```jsx
+```jsx | pure
 import { PubLoginForm } from 'work-boost';
 import { Form } from 'antd';
 

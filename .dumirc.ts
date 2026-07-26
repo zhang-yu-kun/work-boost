@@ -1,11 +1,7 @@
 import { defineConfig } from 'dumi';
-import path from 'path';
 
 export default defineConfig({
   outputPath: 'docs-dist',
-  alias: {
-    'work-boost': path.resolve(__dirname, 'src'),
-  },
   themeConfig: {
     logo: false,
     name: 'work-boost',

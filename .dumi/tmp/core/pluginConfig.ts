@@ -303,6 +303,11 @@ interface IConfigTypes {
     reactCompiler: boolean | { [x: string]: any };
     utoopack: boolean | {
     root?: (string | undefined);
+    watch?: ({
+    pollIntervalMs?: (number | undefined);
+    ignored?: (Array<string> | undefined);
+    nodeModulesRegexes?: (Array<string> | undefined);
+} | undefined);
 };
     hmrGuardian: boolean;
     verifyCommit: {

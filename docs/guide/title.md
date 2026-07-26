@@ -18,7 +18,7 @@ group:
 
 ### 基础用法
 
-```jsx
+```jsx | pure
 import { PubTitle } from 'work-boost';
 
 export default () => <PubTitle text="测试" />;
@@ -26,7 +26,7 @@ export default () => <PubTitle text="测试" />;
 
 ### 不同大小
 
-```jsx
+```jsx | pure
 import { PubTitle } from 'work-boost';
 
 export default () => <PubTitle size="middle" text="测试" />;

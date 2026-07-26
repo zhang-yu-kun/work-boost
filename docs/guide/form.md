@@ -16,7 +16,7 @@ _此功能需要搭配 antd 的 Form 组件使用。_
 
 ### 基础用法
 
-```jsx
+```jsx | pure
 import { PubForm } from 'work-boost';
 import { Form, Button, Input } from 'antd';
 
@@ -38,7 +38,7 @@ export default () => {
 
 ### 自定义表单项
 
-```jsx
+```jsx | pure
 import { PubForm } from 'work-boost';
 import { Form, Button, Input, Row, Col } from 'antd';
 

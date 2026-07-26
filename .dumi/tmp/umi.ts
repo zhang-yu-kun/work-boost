@@ -3,8 +3,8 @@
 // DO NOT CHANGE IT MANUALLY!
 import './core/polyfill';
 import { getPluginManager as getDumiPluginManager } from './core/plugin';
-import { setPluginManager as setDumiPluginManager } from 'D:/demos/project/new/work-boost/node_modules/dumi/dist/client/theme-api/utils.js';
-import { renderClient } from 'D:/demos/project/new/work-boost/node_modules/@umijs/renderer-react';
+import { setPluginManager as setDumiPluginManager } from 'D:/demos/project/work-boost/node_modules/dumi/dist/client/theme-api/utils.js';
+import { renderClient } from 'D:/demos/project/work-boost/node_modules/@umijs/renderer-react';
 import { getRoutes } from './core/route';
 import { createPluginManager } from './core/plugin';
 import { createHistory } from './core/history';
@@ -104,7 +104,7 @@ render();
 
     if (typeof window !== 'undefined') {
       window.g_umi = {
-        version: '4.6.76',
+        version: '4.6.82',
       };
     }
     

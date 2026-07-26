@@ -1,8 +1,8 @@
 {
-  "cwd": "D:\\demos\\project\\new\\work-boost",
+  "cwd": "D:\\demos\\project\\work-boost",
   "pkg": {
     "name": "work-boost",
-    "version": "1.0.0",
+    "version": "0.6.0",
     "description": "A React component library based on Ant Design 6",
     "license": "MIT",
     "module": "dist/index.js",
@@ -66,28 +66,36 @@
       "react-dom": ">=18.0.0"
     },
     "devDependencies": {
+      "@babel/core": "^7.24.0",
+      "@babel/preset-env": "^7.24.0",
+      "@babel/preset-react": "^7.24.0",
+      "@babel/preset-typescript": "^7.24.0",
       "@commitlint/cli": "^19.0.0",
       "@commitlint/config-conventional": "^19.0.0",
+      "@swc/core": "^1.15.46",
+      "@swc/jest": "^0.2.39",
+      "@testing-library/dom": "^10.4.1",
       "@testing-library/jest-dom": "^6.6.3",
       "@testing-library/react": "^16.3.0",
       "@testing-library/user-event": "^14.6.1",
-      "@types/jest": "^30.0.0",
+      "@types/jest": "^29.5.14",
       "@types/react": "^18.3.23",
       "@types/react-dom": "^18.3.7",
       "@umijs/lint": "^4.0.0",
+      "babel-jest": "^29.7.0",
       "dumi": "^2.4.13",
       "eslint": "^9.25.0",
       "father": "^4.1.0",
       "husky": "^9.0.0",
-      "jest": "^30.0.2",
-      "jest-environment-jsdom": "^30.0.2",
+      "jest": "^29.7.0",
+      "jest-environment-jsdom": "^29.7.0",
       "lint-staged": "^15.0.0",
       "prettier": "^3.0.0",
       "prettier-plugin-organize-imports": "^4.0.0",
       "prettier-plugin-packagejson": "^2.2.18",
       "stylelint": "^16.0.0",
-      "ts-jest": "^29.4.0",
-      "typescript": "^7.0.2"
+      "typescript": "^6.0.0",
+      "ts-jest": "^29.1.0"
     },
     "peerDependencies": {
       "react": ">=18.0.0",
@@ -100,18 +108,18 @@
       "Evans"
     ]
   },
-  "pkgPath": "D:\\demos\\project\\new\\work-boost\\package.json",
+  "pkgPath": "D:\\demos\\project\\work-boost\\package.json",
   "plugins": {
     "./node_modules/@umijs/core/dist/service/servicePlugin": {
       "config": {},
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 1
       },
       "enableBy": "register",
       "type": "preset",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/core/dist/service/servicePlugin.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/core/dist/service/servicePlugin.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/core/dist/service/servicePlugin",
       "key": "servicePlugin"
     },
@@ -119,12 +127,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 12
+        "register": 26
       },
       "enableBy": "register",
       "type": "preset",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/index.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/index.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "@umijs/preset-umi",
       "key": "umi"
     },
@@ -132,12 +140,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 6
+        "register": 8
       },
       "enableBy": "register",
       "type": "preset",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/preset.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/preset.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/preset",
       "key": "dumi-preset"
     },
@@ -153,8 +161,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/registerMethods.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/registerMethods.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/registerMethods",
       "key": "registerMethods"
     },
@@ -170,8 +178,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/404/404.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/404/404.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/404/404",
       "key": "404"
     },
@@ -179,12 +187,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 5
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/aiDev/aiDev.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/aiDev/aiDev.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/aiDev/aiDev",
       "key": "aiDev"
     },
@@ -193,15 +201,15 @@
       "time": {
         "hooks": {
           "modifyAppData": [
-            28
+            22
           ]
         },
-        "register": 33
+        "register": 31
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/appData/appData.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/appData/appData.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/appData/appData",
       "key": "appData"
     },
@@ -213,8 +221,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/appData/umiInfo.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/appData/umiInfo.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/appData/umiInfo",
       "key": "umiInfo"
     },
@@ -233,8 +241,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/check/check.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/check/check.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/check/check",
       "key": "check"
     },
@@ -250,8 +258,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/check/babel722.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/check/babel722.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/check/babel722",
       "key": "babel722"
     },
@@ -259,12 +267,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 1
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/codeSplitting/codeSplitting.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/codeSplitting/codeSplitting.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/codeSplitting/codeSplitting",
       "key": "codeSplitting"
     },
@@ -276,12 +284,12 @@
             0
           ]
         },
-        "register": 17
+        "register": 14
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/configPlugins/configPlugins.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/configPlugins/configPlugins.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/configPlugins/configPlugins",
       "key": "configPlugins"
     },
@@ -1111,10 +1119,10 @@
       "config": {
         "default": {
           "umi": "@@/exports",
-          "react": "D:\\demos\\project\\new\\work-boost\\node_modules\\react",
-          "react-dom": "D:\\demos\\project\\new\\work-boost\\node_modules\\react-dom",
-          "react-router": "D:\\demos\\project\\new\\work-boost\\node_modules\\react-router",
-          "react-router-dom": "D:\\demos\\project\\new\\work-boost\\node_modules\\react-router-dom"
+          "react": "D:\\demos\\project\\work-boost\\node_modules\\react",
+          "react-dom": "D:\\demos\\project\\work-boost\\node_modules\\react-dom",
+          "react-router": "D:\\demos\\project\\work-boost\\node_modules\\react-router",
+          "react-router-dom": "D:\\demos\\project\\work-boost\\node_modules\\react-router-dom"
         }
       },
       "type": "plugin",
@@ -1132,8 +1140,8 @@
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/crossorigin/crossorigin.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/crossorigin/crossorigin.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/crossorigin/crossorigin",
       "key": "crossorigin"
     },
@@ -1145,12 +1153,12 @@
             1
           ]
         },
-        "register": 1
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/depsOnDemand/depsOnDemand.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/depsOnDemand/depsOnDemand.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/depsOnDemand/depsOnDemand",
       "key": "depsOnDemand"
     },
@@ -1162,8 +1170,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/devTool/devTool.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/devTool/devTool.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/devTool/devTool",
       "key": "devTool"
     },
@@ -1171,12 +1179,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 155
+        "register": 84
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/esbuildHelperChecker/esbuildHelperChecker.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/esbuildHelperChecker/esbuildHelperChecker.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/esbuildHelperChecker/esbuildHelperChecker",
       "key": "esbuildHelperChecker"
     },
@@ -1184,12 +1192,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 79
+        "register": 60
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/esmi/esmi.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/esmi/esmi.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/esmi/esmi",
       "key": "esmi"
     },
@@ -1201,12 +1209,12 @@
             0
           ]
         },
-        "register": 9
+        "register": 7
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/exportStatic/exportStatic.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/exportStatic/exportStatic.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/exportStatic/exportStatic",
       "key": "exportStatic"
     },
@@ -1215,15 +1223,15 @@
       "time": {
         "hooks": {
           "modifyAppData": [
-            1
+            0
           ]
         },
-        "register": 2
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/favicons/favicons.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/favicons/favicons.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/favicons/favicons",
       "key": "favicons"
     },
@@ -1235,8 +1243,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/helmet/helmet.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/helmet/helmet.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/helmet/helmet",
       "key": "helmet"
     },
@@ -1248,8 +1256,8 @@
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/icons/icons.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/icons/icons.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/icons/icons",
       "key": "icons"
     },
@@ -1258,14 +1266,14 @@
       "time": {
         "hooks": {
           "onStart": [
-            2
+            1
           ]
         },
-        "register": 45
+        "register": 36
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/mock/mock.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/mock/mock.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/mock/mock",
       "key": "mock"
     },
@@ -1277,8 +1285,8 @@
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/mpa/mpa.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/mpa/mpa.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/mpa/mpa",
       "key": "mpa"
     },
@@ -1286,11 +1294,11 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 2
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/okam/okam.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/okam/okam.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/okam/okam",
       "key": "okam"
     },
@@ -1302,8 +1310,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/overrides/overrides.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/overrides/overrides.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/overrides/overrides",
       "key": "overrides"
     },
@@ -1315,8 +1323,8 @@
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/phantomDependency/phantomDependency.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/phantomDependency/phantomDependency.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/phantomDependency/phantomDependency",
       "key": "phantomDependency"
     },
@@ -1325,14 +1333,14 @@
       "time": {
         "hooks": {
           "modifyConfig": [
-            2
+            1
           ]
         },
         "register": 3
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/polyfill/polyfill.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/polyfill/polyfill.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/polyfill/polyfill",
       "key": "polyfill"
     },
@@ -1344,8 +1352,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/polyfill/publicPathPolyfill.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/polyfill/publicPathPolyfill.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/polyfill/publicPathPolyfill",
       "key": "publicPathPolyfill"
     },
@@ -1357,8 +1365,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/prepare/prepare.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/prepare/prepare.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/prepare/prepare",
       "key": "prepare"
     },
@@ -1366,12 +1374,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/routePrefetch/routePrefetch.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/routePrefetch/routePrefetch.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/routePrefetch/routePrefetch",
       "key": "routePrefetch"
     },
@@ -1383,8 +1391,8 @@
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/stagewise/stagewise.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/stagewise/stagewise.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/stagewise/stagewise",
       "key": "stagewise"
     },
@@ -1392,12 +1400,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 3
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/terminal/terminal.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/terminal/terminal.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/terminal/terminal",
       "key": "terminal"
     },
@@ -1405,12 +1413,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 7
+        "register": 10
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/tmpFiles/tmpFiles.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/tmpFiles/tmpFiles.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/tmpFiles/tmpFiles",
       "key": "tmpFiles"
     },
@@ -1422,8 +1430,8 @@
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/clientLoader/clientLoader.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/clientLoader/clientLoader.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/clientLoader/clientLoader",
       "key": "clientLoader"
     },
@@ -1434,8 +1442,8 @@
         "register": 1
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/routeProps/routeProps.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/routeProps/routeProps.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/routeProps/routeProps",
       "key": "routeProps"
     },
@@ -1443,12 +1451,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 4
+        "register": 7
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/ssr/ssr.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/ssr/ssr.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/ssr/ssr",
       "key": "ssr"
     },
@@ -1456,12 +1464,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 4
+        "register": 6
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/tmpFiles/configTypes.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/tmpFiles/configTypes.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/tmpFiles/configTypes",
       "key": "configTypes"
     },
@@ -1469,12 +1477,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 5
+        "register": 7
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/transform/transform.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/transform/transform.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/transform/transform",
       "key": "transform"
     },
@@ -1482,12 +1490,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 5
+        "register": 6
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/lowImport/lowImport.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/lowImport/lowImport.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/lowImport/lowImport",
       "key": "lowImport"
     },
@@ -1495,12 +1503,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 1
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/vite/vite.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/vite/vite.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/vite/vite",
       "key": "vite"
     },
@@ -1508,11 +1516,11 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 8
+        "register": 17
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/apiRoute/apiRoute.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/apiRoute/apiRoute.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/apiRoute/apiRoute",
       "key": "apiRoute"
     },
@@ -1520,12 +1528,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 41
+        "register": 23
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/monorepo/redirect.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/monorepo/redirect.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/monorepo/redirect",
       "key": "monorepoRedirect"
     },
@@ -1536,8 +1544,8 @@
         "register": 3
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/test/test.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/test/test.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/test/test",
       "key": "test"
     },
@@ -1549,8 +1557,8 @@
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/clickToComponent/clickToComponent.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/clickToComponent/clickToComponent.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/clickToComponent/clickToComponent",
       "key": "clickToComponent"
     },
@@ -1558,12 +1566,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1090
+        "register": 949
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/legacy/legacy.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/legacy/legacy.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/legacy/legacy",
       "key": "legacy"
     },
@@ -1575,8 +1583,8 @@
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/classPropertiesLoose/classPropertiesLoose.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/classPropertiesLoose/classPropertiesLoose.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/classPropertiesLoose/classPropertiesLoose",
       "key": "classPropertiesLoose"
     },
@@ -1587,8 +1595,8 @@
         "register": 2
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/webpack/webpack.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/webpack/webpack.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/webpack/webpack",
       "key": "preset-umi:webpack"
     },
@@ -1604,8 +1612,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/swc/swc.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/swc/swc.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/swc/swc",
       "key": "swc"
     },
@@ -1613,11 +1621,11 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 4
+        "register": 6
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/ui/ui.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/ui/ui.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/ui/ui",
       "key": "ui"
     },
@@ -1629,8 +1637,8 @@
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/mako/mako.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/mako/mako.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/mako/mako",
       "key": "mako"
     },
@@ -1642,8 +1650,8 @@
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/reactCompiler/forget.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/reactCompiler/forget.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/reactCompiler/forget",
       "key": "forget"
     },
@@ -1654,8 +1662,8 @@
         "register": 1
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/reactCompiler/reactCompiler.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/reactCompiler/reactCompiler.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/reactCompiler/reactCompiler",
       "key": "reactCompiler"
     },
@@ -1663,11 +1671,11 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 3
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/utoopack/utoopack.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/utoopack/utoopack.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/utoopack/utoopack",
       "key": "utoopack"
     },
@@ -1675,11 +1683,11 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 6
+        "register": 5
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/hmrGuardian/hmrGuardian.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/hmrGuardian/hmrGuardian.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/hmrGuardian/hmrGuardian",
       "key": "hmrGuardian"
     },
@@ -1687,11 +1695,11 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 46
+        "register": 34
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/routePreloadOnLoad/routePreloadOnLoad",
       "key": "routePreloadOnLoad"
     },
@@ -1699,12 +1707,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 3
+        "register": 4
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/features/bundler/bundler.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/features/bundler/bundler.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/features/bundler/bundler",
       "key": "preset-umi:bundler"
     },
@@ -1712,12 +1720,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 9
+        "register": 8
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/build.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/build.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/build",
       "key": "build"
     },
@@ -1725,12 +1733,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 66
+        "register": 48
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/config/config.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/config/config.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/config/config",
       "key": "config"
     },
@@ -1739,14 +1747,14 @@
       "time": {
         "hooks": {
           "modifyAppData": [
-            33
+            23
           ]
         },
-        "register": 81
+        "register": 86
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/dev/dev.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/dev/dev.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/dev/dev",
       "key": "dev"
     },
@@ -1754,12 +1762,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 3
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/help.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/help.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/help",
       "key": "help"
     },
@@ -1771,8 +1779,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/lint.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/lint.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/lint",
       "key": "lint"
     },
@@ -1780,12 +1788,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/setup.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/setup.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/setup",
       "key": "setup"
     },
@@ -1797,8 +1805,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/deadcode.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/deadcode.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/deadcode",
       "key": "deadcode"
     },
@@ -1810,8 +1818,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/version.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/version.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/version",
       "key": "version"
     },
@@ -1819,12 +1827,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 4
+        "register": 6
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/page.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/page.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/page",
       "key": "generator:page"
     },
@@ -1836,8 +1844,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/prettier.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/prettier.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/prettier",
       "key": "generator:prettier"
     },
@@ -1845,12 +1853,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/tsconfig.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/tsconfig.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/tsconfig",
       "key": "generator:tsconfig"
     },
@@ -1858,12 +1866,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/jest.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/jest.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/jest",
       "key": "generator:jest"
     },
@@ -1875,8 +1883,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/tailwindcss.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/tailwindcss.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/tailwindcss",
       "key": "generator:tailwindcss"
     },
@@ -1888,8 +1896,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/dva.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/dva.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/dva",
       "key": "generator:dva"
     },
@@ -1901,8 +1909,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/component.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/component.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/component",
       "key": "generator:component"
     },
@@ -1910,12 +1918,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/mock.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/mock.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/mock",
       "key": "generator:mock"
     },
@@ -1923,12 +1931,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/cypress.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/cypress.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/cypress",
       "key": "generator:cypress"
     },
@@ -1936,12 +1944,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/api.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/api.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/api",
       "key": "generator:api"
     },
@@ -1949,12 +1957,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/precommit.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/generators/precommit.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/generators/precommit",
       "key": "generator:precommit"
     },
@@ -1962,12 +1970,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/plugin.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/plugin.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/plugin",
       "key": "command:plugin"
     },
@@ -1975,12 +1983,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/verify-commit.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/verify-commit.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/verify-commit",
       "key": "verifyCommit"
     },
@@ -1988,12 +1996,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 4
+        "register": 5
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/preview.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/preview.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/preview",
       "key": "preview"
     },
@@ -2005,8 +2013,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/preset-umi/dist/commands/mfsu/mfsu.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/preset-umi/dist/commands/mfsu/mfsu.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/preset-umi/dist/commands/mfsu/mfsu",
       "key": "mfsu-cli"
     },
@@ -2014,12 +2022,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/plugin-run/dist/index.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/plugin-run/dist/index.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "@umijs/plugin-run",
       "key": "run"
     },
@@ -2031,8 +2039,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/registerMethods.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/registerMethods.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/registerMethods",
       "key": "dumi:registerMethods"
     },
@@ -2044,8 +2052,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/configPlugins/index.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/configPlugins/index.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/configPlugins/index",
       "key": "index"
     },
@@ -2146,8 +2154,8 @@
         "register": 2
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/autoAlias.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/autoAlias.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/autoAlias",
       "key": "autoAlias"
     },
@@ -2159,18 +2167,18 @@
             0
           ],
           "modifyDefaultConfig": [
-            1
+            0
           ],
           "onCheck": [
-            4
+            2
           ]
         },
-        "register": 5
+        "register": 4
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/derivative.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/derivative.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/derivative",
       "key": "dumi:derivative"
     },
@@ -2180,11 +2188,11 @@
       },
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 1
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/compiled/@umijs/plugins/index.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/compiled/@umijs/plugins/index.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "@umijs/plugins",
       "key": "analytics"
     },
@@ -2192,12 +2200,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 3
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/sideEffects/index.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/sideEffects/index.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/sideEffects/index",
       "key": "dumi:sideEffects"
     },
@@ -2209,12 +2217,12 @@
             0
           ]
         },
-        "register": 0
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/exports.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/exports.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/exports",
       "key": "dumi:exports"
     },
@@ -2229,12 +2237,12 @@
             1
           ]
         },
-        "register": 36
+        "register": 29
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/compile/index.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/compile/index.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/compile/index",
       "key": "dumi:compile"
     },
@@ -2246,18 +2254,18 @@
             0
           ],
           "addLayouts": [
-            1
+            0
           ],
           "modifyRoutes": [
-            11
+            6
           ]
         },
-        "register": 4
+        "register": 9
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/routes.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/routes.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/routes",
       "key": "dumi:routes"
     },
@@ -2266,15 +2274,15 @@
       "time": {
         "hooks": {
           "modifyRoutes": [
-            1
+            0
           ]
         },
-        "register": 4
+        "register": 3
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/meta.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/meta.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/meta",
       "key": "meta"
     },
@@ -2286,15 +2294,15 @@
             0
           ],
           "modifyRoutes": [
-            0
+            1
           ]
         },
-        "register": 0
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/tabs.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/tabs.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/tabs",
       "key": "tabs"
     },
@@ -2303,19 +2311,19 @@
       "time": {
         "hooks": {
           "modifyConfig": [
-            1
+            0
           ],
           "modifyAppData": [
-            1,
-            5
+            0,
+            3
           ]
         },
-        "register": 42
+        "register": 41
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/theme/index.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/theme/index.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/theme/index",
       "key": "dumi:theme"
     },
@@ -2335,15 +2343,15 @@
             0
           ],
           "onCheck": [
-            0
+            1
           ]
         },
-        "register": 1
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/locales.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/locales.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/locales",
       "key": "locales"
     },
@@ -2355,8 +2363,8 @@
       },
       "enableBy": "config",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/parser.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/parser.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/parser",
       "key": "apiParser"
     },
@@ -2364,11 +2372,11 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 0
+        "register": 1
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/assets.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/assets.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/assets",
       "key": "assets"
     },
@@ -2379,8 +2387,8 @@
         "register": 2
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/exportStatic.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/exportStatic.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/exportStatic",
       "key": "dumi:exportStatic"
     },
@@ -2388,11 +2396,11 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 16
+        "register": 20
       },
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/sitemap.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/sitemap.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/sitemap",
       "key": "sitemap"
     },
@@ -2404,8 +2412,8 @@
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/dumi/dist/features/html2sketch.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/html2sketch.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/dumi/dist/features/html2sketch",
       "key": "html2sketch"
     },
@@ -2413,12 +2421,12 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
-      "path": "D:/demos/project/new/work-boost/node_modules/@umijs/core/dist/service/generatePlugin.js",
-      "cwd": "D:\\demos\\project\\new\\work-boost",
+      "path": "D:/demos/project/work-boost/node_modules/@umijs/core/dist/service/generatePlugin.js",
+      "cwd": "D:\\demos\\project\\work-boost",
       "id": "./node_modules/@umijs/core/dist/service/generatePlugin",
       "key": "generatePlugin"
     }
@@ -2430,9 +2438,6 @@
   },
   "userConfig": {
     "outputPath": "docs-dist",
-    "alias": {
-      "work-boost": "D:\\demos\\project\\new\\work-boost\\src"
-    },
     "themeConfig": {
       "logo": false,
       "name": "work-boost",
@@ -2461,7 +2466,7 @@
     "hash": true,
     "autoAlias": false
   },
-  "mainConfigFile": "D:\\demos\\project\\new\\work-boost\\.dumirc.ts",
+  "mainConfigFile": "D:\\demos\\project\\work-boost\\.dumirc.ts",
   "config": {
     "routeLoader": {
       "moduleType": "esm"
@@ -2479,53 +2484,52 @@
     "autoCSSModules": true,
     "alias": {
       "umi": "@@/exports",
-      "react": "D:\\demos\\project\\new\\work-boost\\node_modules\\react",
-      "react-dom": "D:\\demos\\project\\new\\work-boost\\node_modules\\react-dom",
-      "react-router": "D:\\demos\\project\\new\\work-boost\\node_modules\\react-router",
-      "react-router-dom": "D:\\demos\\project\\new\\work-boost\\node_modules\\react-router-dom",
-      "work-boost": "D:\\demos\\project\\new\\work-boost\\src",
-      "@": "D:/demos/project/new/work-boost/src",
-      "@@": "D:/demos/project/new/work-boost/.dumi/tmp",
-      "regenerator-runtime": "D:\\demos\\project\\new\\work-boost\\node_modules\\regenerator-runtime",
+      "react": "D:\\demos\\project\\work-boost\\node_modules\\react",
+      "react-dom": "D:\\demos\\project\\work-boost\\node_modules\\react-dom",
+      "react-router": "D:\\demos\\project\\work-boost\\node_modules\\react-router",
+      "react-router-dom": "D:\\demos\\project\\work-boost\\node_modules\\react-router-dom",
+      "@": "D:/demos/project/work-boost/src",
+      "@@": "D:/demos/project/work-boost/.dumi/tmp",
+      "regenerator-runtime": "D:\\demos\\project\\work-boost\\node_modules\\regenerator-runtime",
       "dumi$": "@@/dumi/exports",
-      "dumi/theme/layouts/DocLayout": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/layouts/DocLayout/index.js",
-      "dumi/theme/builtins/API": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/builtins/API/index.js",
-      "dumi/theme/builtins/Badge": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/builtins/Badge/index.js",
-      "dumi/theme/builtins/CodeGroup": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/builtins/CodeGroup/index.js",
-      "dumi/theme/builtins/Container": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/builtins/Container/index.js",
-      "dumi/theme/builtins/Previewer": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/builtins/Previewer/index.js",
-      "dumi/theme/builtins/SourceCode": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/builtins/SourceCode/index.js",
-      "dumi/theme/builtins/Table": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/builtins/Table/index.js",
-      "dumi/theme/builtins/Tree": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/builtins/Tree/index.js",
-      "dumi/theme/slots/ColorSwitch": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/ColorSwitch/index.js",
-      "dumi/theme/slots/Content": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/Content/index.js",
-      "dumi/theme/slots/ContentFooter": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/ContentFooter/index.js",
-      "dumi/theme/slots/ContentTabs": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/ContentTabs/index.js",
-      "dumi/theme/slots/Features": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/Features/index.js",
-      "dumi/theme/slots/Footer": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/Footer/index.js",
-      "dumi/theme/slots/Header": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/Header/index.js",
-      "dumi/theme/slots/HeaderExtra": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/HeaderExtra/index.js",
-      "dumi/theme/slots/Hero": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/Hero/index.js",
-      "dumi/theme/slots/HeroTitle": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/HeroTitle/index.js",
-      "dumi/theme/slots/LangSwitch": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/LangSwitch/index.js",
-      "dumi/theme/slots/Loading": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/Loading/index.js",
-      "dumi/theme/slots/Logo": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/Logo/index.js",
-      "dumi/theme/slots/Navbar": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/Navbar/index.js",
-      "dumi/theme/slots/NavbarExtra": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/NavbarExtra/index.js",
-      "dumi/theme/slots/NotFound": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/NotFound/index.js",
-      "dumi/theme/slots/PreviewerActions": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/PreviewerActions/index.js",
-      "dumi/theme/slots/PreviewerActionsExtra": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/PreviewerActionsExtra/index.js",
-      "dumi/theme/slots/RtlSwitch": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/RtlSwitch/index.js",
-      "dumi/theme/slots/SearchBar": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/SearchBar/index.js",
-      "dumi/theme/slots/SearchResult": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/SearchResult/index.js",
-      "dumi/theme/slots/Sidebar": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/Sidebar/index.js",
-      "dumi/theme/slots/SocialIcon": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/SocialIcon/index.js",
-      "dumi/theme/slots/SourceCodeEditor": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/SourceCodeEditor/index.js",
-      "dumi/theme/slots/Tabs": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/Tabs/index.js",
-      "dumi/theme/slots/Toc": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/slots/Toc/index.js",
+      "dumi/theme/layouts/DocLayout": "D:/demos/project/work-boost/node_modules/dumi/theme-default/layouts/DocLayout/index.js",
+      "dumi/theme/builtins/API": "D:/demos/project/work-boost/node_modules/dumi/theme-default/builtins/API/index.js",
+      "dumi/theme/builtins/Badge": "D:/demos/project/work-boost/node_modules/dumi/theme-default/builtins/Badge/index.js",
+      "dumi/theme/builtins/CodeGroup": "D:/demos/project/work-boost/node_modules/dumi/theme-default/builtins/CodeGroup/index.js",
+      "dumi/theme/builtins/Container": "D:/demos/project/work-boost/node_modules/dumi/theme-default/builtins/Container/index.js",
+      "dumi/theme/builtins/Previewer": "D:/demos/project/work-boost/node_modules/dumi/theme-default/builtins/Previewer/index.js",
+      "dumi/theme/builtins/SourceCode": "D:/demos/project/work-boost/node_modules/dumi/theme-default/builtins/SourceCode/index.js",
+      "dumi/theme/builtins/Table": "D:/demos/project/work-boost/node_modules/dumi/theme-default/builtins/Table/index.js",
+      "dumi/theme/builtins/Tree": "D:/demos/project/work-boost/node_modules/dumi/theme-default/builtins/Tree/index.js",
+      "dumi/theme/slots/ColorSwitch": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/ColorSwitch/index.js",
+      "dumi/theme/slots/Content": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/Content/index.js",
+      "dumi/theme/slots/ContentFooter": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/ContentFooter/index.js",
+      "dumi/theme/slots/ContentTabs": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/ContentTabs/index.js",
+      "dumi/theme/slots/Features": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/Features/index.js",
+      "dumi/theme/slots/Footer": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/Footer/index.js",
+      "dumi/theme/slots/Header": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/Header/index.js",
+      "dumi/theme/slots/HeaderExtra": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/HeaderExtra/index.js",
+      "dumi/theme/slots/Hero": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/Hero/index.js",
+      "dumi/theme/slots/HeroTitle": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/HeroTitle/index.js",
+      "dumi/theme/slots/LangSwitch": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/LangSwitch/index.js",
+      "dumi/theme/slots/Loading": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/Loading/index.js",
+      "dumi/theme/slots/Logo": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/Logo/index.js",
+      "dumi/theme/slots/Navbar": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/Navbar/index.js",
+      "dumi/theme/slots/NavbarExtra": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/NavbarExtra/index.js",
+      "dumi/theme/slots/NotFound": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/NotFound/index.js",
+      "dumi/theme/slots/PreviewerActions": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/PreviewerActions/index.js",
+      "dumi/theme/slots/PreviewerActionsExtra": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/PreviewerActionsExtra/index.js",
+      "dumi/theme/slots/RtlSwitch": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/RtlSwitch/index.js",
+      "dumi/theme/slots/SearchBar": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/SearchBar/index.js",
+      "dumi/theme/slots/SearchResult": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/SearchResult/index.js",
+      "dumi/theme/slots/Sidebar": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/Sidebar/index.js",
+      "dumi/theme/slots/SocialIcon": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/SocialIcon/index.js",
+      "dumi/theme/slots/SourceCodeEditor": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/SourceCodeEditor/index.js",
+      "dumi/theme/slots/Tabs": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/Tabs/index.js",
+      "dumi/theme/slots/Toc": "D:/demos/project/work-boost/node_modules/dumi/theme-default/slots/Toc/index.js",
       "dumi/theme": "dumi/theme-original",
-      "dumi/theme-original": "D:/demos/project/new/work-boost/.dumi/tmp/dumi/theme",
-      "dumi/theme-default": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default"
+      "dumi/theme-original": "D:/demos/project/work-boost/.dumi/tmp/dumi/theme",
+      "dumi/theme-default": "D:/demos/project/work-boost/node_modules/dumi/theme-default"
     },
     "themeConfig": {
       "footer": "© 2026 work-boost",
@@ -2574,7 +2578,7 @@
       }
     ],
     "conventionRoutes": {
-      "base": "D:\\demos\\project\\new\\work-boost\\.dumi\\pages",
+      "base": "D:\\demos\\project\\work-boost\\.dumi\\pages",
       "exclude": [
         {}
       ]
@@ -2588,12 +2592,12 @@
       "chrome": 80
     },
     "extraBabelIncludes": [
-      "D:\\demos\\project\\new\\work-boost\\node_modules\\dumi\\dist\\client\\theme-api"
+      "D:\\demos\\project\\work-boost\\node_modules\\dumi\\dist\\client\\theme-api"
     ],
     "theme": {
       "dark-selector": "~'[data-prefers-color=\"dark\"]'"
     },
-    "babelLoaderCustomize": "D:\\demos\\project\\new\\work-boost\\node_modules\\dumi\\dist\\features\\compile\\babelLoaderCustomize.js",
+    "babelLoaderCustomize": "D:\\demos\\project\\work-boost\\node_modules\\dumi\\dist\\features\\compile\\babelLoaderCustomize.js",
     "define": {
       "SEARCH_WORKER_CODE": "\"use strict\";(()=>{var P=Object.create;var I=Object.defineProperty;var z=Object.getOwnPropertyDescriptor;var D=Object.getOwnPropertyNames,R=Object.getOwnPropertySymbols,B=Object.getPrototypeOf,E=Object.prototype.hasOwnProperty,L=Object.prototype.propertyIsEnumerable;var O=(e,t,i)=>t in e?I(e,t,{enumerable:!0,configurable:!0,writable:!0,value:i}):e[t]=i,M=(e,t)=>{for(var i in t||(t={}))E.call(t,i)&&O(e,i,t[i]);if(R)for(var i of R(t))L.call(t,i)&&O(e,i,t[i]);return e};var F=(e,t)=>()=>(t||e((t={exports:{}}).exports,t),t.exports);var N=(e,t,i,h)=>{if(t&&typeof t==\"object\"||typeof t==\"function\")for(let a of D(t))!E.call(e,a)&&a!==i&&I(e,a,{get:()=>t[a],enumerable:!(h=z(t,a))||h.enumerable});return e};var W=(e,t,i)=>(i=e!=null?P(B(e)):{},N(t||!e||!e.__esModule?I(i,\"default\",{value:e,enumerable:!0}):i,e));var j=F((K,w)=>{w.exports=function(e){var t={};function i(h){if(t[h])return t[h].exports;var a=t[h]={exports:{},id:h,loaded:!1};return e[h].call(a.exports,a,a.exports,i),a.loaded=!0,a.exports}return i.m=e,i.c=t,i.p=\"\",i(0)}([function(e,t,i){e.exports=i(1)},function(e,t,i){\"use strict\";Object.defineProperty(t,\"__esModule\",{value:!0});var h=i(2);Object.defineProperty(t,\"combineChunks\",{enumerable:!0,get:function(){return h.combineChunks}}),Object.defineProperty(t,\"fillInChunks\",{enumerable:!0,get:function(){return h.fillInChunks}}),Object.defineProperty(t,\"findAll\",{enumerable:!0,get:function(){return h.findAll}}),Object.defineProperty(t,\"findChunks\",{enumerable:!0,get:function(){return h.findChunks}})},function(e,t){\"use strict\";Object.defineProperty(t,\"__esModule\",{value:!0});var i=t.findAll=function(s){var n=s.autoEscape,g=s.caseSensitive,f=g===void 0?!1:g,p=s.findChunks,u=p===void 0?a:p,c=s.sanitize,v=s.searchWords,T=s.textToHighlight;return l({chunksToHighlight:h({chunks:u({autoEscape:n,caseSensitive:f,sanitize:c,searchWords:v,textToHighlight:T})}),totalLength:T?T.length:0})},h=t.combineChunks=function(s){var n=s.chunks;return n=n.sort(function(g,f){return g.start-f.start}).reduce(function(g,f){if(g.length===0)return[f];var p=g.pop();if(f.start<=p.end){var u=Math.max(p.end,f.end);g.push({highlight:!1,start:p.start,end:u})}else g.push(p,f);return g},[]),n},a=function(s){var n=s.autoEscape,g=s.caseSensitive,f=s.sanitize,p=f===void 0?d:f,u=s.searchWords,c=s.textToHighlight;return c=p(c),u.filter(function(v){return v}).reduce(function(v,T){T=p(T),n&&(T=r(T));for(var m=new RegExp(T,g?\"g\":\"gi\"),x=void 0;x=m.exec(c);){var S=x.index,$=m.lastIndex;$>S&&v.push({highlight:!1,start:S,end:$}),x.index===m.lastIndex&&m.lastIndex++}return v},[])};t.findChunks=a;var l=t.fillInChunks=function(s){var n=s.chunksToHighlight,g=s.totalLength,f=[],p=function(v,T,m){T-v>0&&f.push({start:v,end:T,highlight:m})};if(n.length===0)p(0,g,!1);else{var u=0;n.forEach(function(c){p(u,c.start,!1),p(c.start,c.end,!0),u=c.end}),p(u,g,!1)}return f};function d(o){return o}function r(o){return o.replace(/[\\-\\[\\]\\/\\{\\}\\(\\)\\*\\+\\?\\.\\\\\\^\\$\\|]/g,\"\\\\$&\")}}])});var C=W(j());var H=\"tab\";function k(e,t,i,h,a){let l=a!==void 0;return h.reduce((r,o)=>(o.tocIndex===a&&(r[o.paraId]=(r[o.paraId]||\"\").concat(o.value)),r),[]).filter(Boolean).length||l?{rawTitle:e,title:t,link:i,paragraphs:h.reduce((r,o)=>{var s,n;return o.tocIndex===a&&((n=r[s=o.paraId])!=null||(r[s]=\"\"),r[o.paraId]+=o.value),r},[]).filter(Boolean)}:null}function y(e){return[e.title,e.subtitle].filter(Boolean).join(\" \")}function _(e,t,i){let h=[],a=Object.values(t).reduce((l,d)=>{var r,o;return d.asset&&((o=l[r=d.routeId])!=null||(l[r]=[]),l[d.routeId].push(d)),l},{});return Object.values(e).forEach(l=>{var d;if(\"meta\"in l&&!(\"isLayout\"in l)){let r=l.meta,o=l.path.replace(/^([^/])/,\"/$1\")||\"/\",s=i.find(u=>o===u.link||o.startsWith(`${u.activePath}/`)),n=(a[l.id]||[]).map(u=>{var c;return(c=u.asset)==null?void 0:c.id}),g=k(\"\",y(r.frontmatter),o,r.texts),f=r.toc.reduce((u,c,v)=>{if(!n.includes(c.id)&&c.depth>=1){let T=y(r.frontmatter);c.depth!==1&&(T=`${T} - ${c.title}`),u.push(k(c.title,T,`${o}#${c.id}`,r.texts,v))}return u},[]),p=(r.tabs||[]).reduce((u,{key:c,meta:v})=>{let T=k(\"\",`${y(r.frontmatter)} - ${v.frontmatter.title}`,`${o}?${H}=${c}`,v.texts);return T&&u.push(T),u.push(...v.toc.map((m,x)=>k(m.title,`${y(r.frontmatter)} - ${v.frontmatter.title} - ${m.title}`,`${o}?${H}=${c}#${m.id}`,v.texts,x))),u},[]);h.push({navTitle:s==null?void 0:s.title,navOrder:s?i.indexOf(s):1/0,title:y(r.frontmatter),link:o,sections:[...g?[g]:[],...f,...p],demos:((d=a[l.id])==null?void 0:d.map(u=>({link:`${o}#${u.asset.id}`,rawTitle:u.asset.title||\"\",title:u.asset.title||y(r.frontmatter),description:u.asset.description||\"\",keywords:u.asset.keywords||[]})))||[]})}}),h}function b(e=\"\",t,i=1){let h=(0,C.findAll)({textToHighlight:e,searchWords:t,autoEscape:!0}),a={};return[h.map(({start:l,end:d,highlight:r},o)=>{let s={text:e.slice(l,d)};return o===0&&!r&&h.length>1&&s.text.length>20&&(s.text=`...${s.text.slice(-20)}`),r&&(s.highlighted=!0,a[t.find(n=>s.text.includes(n))]=i),s}),a]}function Y(e,t){let i=t.split(\" \"),h=new RegExp(t.replace(/[.*+?^${}()|[\\]\\\\]/g,\"\\\\$&\").replace(/\\s+/g,\"|\"),\"i\"),a={};return e.forEach(l=>{var o,s;let d=l.title,r=[];if(l.sections.forEach(n=>{for(let g of n.paragraphs)if(h.test(g)){let[f,p]=b(n.title,i,10),[u,c]=b(g,i);r.push({type:\"content\",link:n.link,priority:Object.values(M(M({},c),p)).reduce((v,T)=>v+T,0),highlightTitleTexts:f,highlightTexts:u,pageTitle:d});return}if(h.test(n.rawTitle)&&!h.test(l.title)){let[g,f]=b(n.title,i,10);r.push({type:\"title\",link:n.link,priority:Object.values(f).reduce((p,u)=>p+u,0),highlightTitleTexts:g,highlightTexts:b(n.paragraphs[0]||\"\",i)[0],pageTitle:d})}}),l.demos.forEach(n=>{if(h.test(n.rawTitle)||h.test(n.description)){let[g,f]=b(n.title,i,10),[p,u]=b(n.description,i);r.push({type:\"demo\",link:n.link,priority:Object.values(M(M({},u),f)).reduce((c,v)=>c+v,0),highlightTitleTexts:g,highlightTexts:p,pageTitle:d})}}),h.test(l.title)){let[n,g]=b(l.title,i,100);r.push({type:\"page\",link:l.link,priority:Object.values(g).reduce((f,p)=>f+p,0),highlightTitleTexts:n,highlightTexts:b(((o=l.sections[0])==null?void 0:o.paragraphs[0])||\"\",i)[0],pageTitle:d})}if(r.length){let n=l.navTitle||\"$ROOT\";(s=a[n])!=null||(a[n]={title:l.navTitle,priority:l.navOrder*1e3,hints:[]}),a[n].hints.push(...r)}}),Object.values(a).forEach(({hints:l})=>{l.sort((d,r)=>r.priority-d.priority)}),Object.values(a).sort((l,d)=>d.priority-l.priority)}var A;self.onmessage=({data:e})=>{switch(e.action){case\"generate-metadata\":A=_(e.args.routes,e.args.demos,e.args.nav);break;case\"get-search-result\":self.postMessage(Y(A,e.args.keywords));break;default:}};})();\n"
     }
@@ -2604,20 +2608,20 @@
       "path": "*",
       "absPath": "/*",
       "parentId": "DocLayout",
-      "file": "D:\\demos\\project\\new\\work-boost\\node_modules\\dumi\\dist\\client\\pages\\404.js"
+      "file": "D:\\demos\\project\\work-boost\\node_modules\\dumi\\dist\\client\\pages\\404.js"
     },
     "dumi-context-layout": {
       "id": "dumi-context-layout",
       "path": "/",
-      "file": "D:/demos/project/new/work-boost/.dumi/tmp/dumi/theme/ContextWrapper",
+      "file": "D:/demos/project/work-boost/.dumi/tmp/dumi/theme/ContextWrapper",
       "absPath": "/",
       "isLayout": true,
-      "__absFile": "D:/demos/project/new/work-boost/.dumi/tmp/dumi/theme/ContextWrapper"
+      "__absFile": "D:/demos/project/work-boost/.dumi/tmp/dumi/theme/ContextWrapper"
     },
     "DocLayout": {
       "id": "DocLayout",
       "path": "/",
-      "file": "D:/demos/project/new/work-boost/node_modules/dumi/theme-default/layouts/DocLayout/index.js",
+      "file": "D:/demos/project/work-boost/node_modules/dumi/theme-default/layouts/DocLayout/index.js",
       "parentId": "dumi-context-layout",
       "absPath": "/",
       "isLayout": true
@@ -2626,77 +2630,77 @@
       "path": "guide/step-form",
       "id": "docs/guide/stepForm",
       "parentId": "DocLayout",
-      "file": "D:/demos/project/new/work-boost/docs/guide/stepForm.md",
+      "file": "D:/demos/project/work-boost/docs/guide/stepForm.md",
       "absPath": "/guide/step-form"
     },
     "docs/guide/layout": {
       "path": "guide/layout",
       "id": "docs/guide/layout",
       "parentId": "DocLayout",
-      "file": "D:/demos/project/new/work-boost/docs/guide/layout.md",
+      "file": "D:/demos/project/work-boost/docs/guide/layout.md",
       "absPath": "/guide/layout"
     },
     "docs/guide/search": {
       "path": "guide/search",
       "id": "docs/guide/search",
       "parentId": "DocLayout",
-      "file": "D:/demos/project/new/work-boost/docs/guide/search.md",
+      "file": "D:/demos/project/work-boost/docs/guide/search.md",
       "absPath": "/guide/search"
     },
     "docs/about/index": {
       "path": "about",
       "id": "docs/about/index",
       "parentId": "DocLayout",
-      "file": "D:/demos/project/new/work-boost/docs/about/index.md",
+      "file": "D:/demos/project/work-boost/docs/about/index.md",
       "absPath": "/about"
     },
     "docs/guide/index": {
       "path": "guide",
       "id": "docs/guide/index",
       "parentId": "DocLayout",
-      "file": "D:/demos/project/new/work-boost/docs/guide/index.md",
+      "file": "D:/demos/project/work-boost/docs/guide/index.md",
       "absPath": "/guide"
     },
     "docs/guide/login": {
       "path": "guide/login",
       "id": "docs/guide/login",
       "parentId": "DocLayout",
-      "file": "D:/demos/project/new/work-boost/docs/guide/login.md",
+      "file": "D:/demos/project/work-boost/docs/guide/login.md",
       "absPath": "/guide/login"
     },
     "docs/guide/table": {
       "path": "guide/table",
       "id": "docs/guide/table",
       "parentId": "DocLayout",
-      "file": "D:/demos/project/new/work-boost/docs/guide/table.md",
+      "file": "D:/demos/project/work-boost/docs/guide/table.md",
       "absPath": "/guide/table"
     },
     "docs/guide/title": {
       "path": "guide/title",
       "id": "docs/guide/title",
       "parentId": "DocLayout",
-      "file": "D:/demos/project/new/work-boost/docs/guide/title.md",
+      "file": "D:/demos/project/work-boost/docs/guide/title.md",
       "absPath": "/guide/title"
     },
     "docs/guide/form": {
       "path": "guide/form",
       "id": "docs/guide/form",
       "parentId": "DocLayout",
-      "file": "D:/demos/project/new/work-boost/docs/guide/form.md",
+      "file": "D:/demos/project/work-boost/docs/guide/form.md",
       "absPath": "/guide/form"
     },
     "docs/about/log": {
       "path": "about/log",
       "id": "docs/about/log",
       "parentId": "DocLayout",
-      "file": "D:/demos/project/new/work-boost/docs/about/log.md",
+      "file": "D:/demos/project/work-boost/docs/about/log.md",
       "absPath": "/about/log"
     },
     "docs/index": {
       "path": "",
       "id": "docs/index",
       "parentId": "DocLayout",
-      "file": "D:/demos/project/new/work-boost/docs/index.md",
+      "file": "D:/demos/project/work-boost/docs/index.md",
       "absPath": "/"
     },
     "demo-render": {
@@ -2704,14 +2708,14 @@
       "path": "~demos/:id",
       "absPath": "/~demos/:id",
       "parentId": "dumi-context-layout",
-      "file": "D:\\demos\\project\\new\\work-boost\\node_modules\\dumi\\dist\\client\\pages\\Demo\\index.js"
+      "file": "D:\\demos\\project\\work-boost\\node_modules\\dumi\\dist\\client\\pages\\Demo\\index.js"
     }
   },
   "apiRoutes": {},
   "hasSrcDir": false,
   "npmClient": "cnpm",
   "umi": {
-    "version": "4.6.76",
+    "version": "4.6.82",
     "name": "Umi",
     "importSource": "umi",
     "cliName": "umi"
@@ -2721,11 +2725,11 @@
   },
   "react": {
     "version": "18.3.1",
-    "path": "D:\\demos\\project\\new\\work-boost\\node_modules\\react"
+    "path": "D:\\demos\\project\\work-boost\\node_modules\\react"
   },
   "react-dom": {
     "version": "18.3.1",
-    "path": "D:\\demos\\project\\new\\work-boost\\node_modules\\react-dom"
+    "path": "D:\\demos\\project\\work-boost\\node_modules\\react-dom"
   },
   "appJS": null,
   "locale": "zh-CN",
@@ -2733,9 +2737,12 @@
   "globalJS": [],
   "overridesCSS": [],
   "bundler": "webpack",
+  "git": {
+    "originUrl": "git@github.com:zhang-yu-kun/work-boost.git"
+  },
   "framework": "react",
   "typescript": {
-    "tsVersion": "7.0.2",
+    "tsVersion": "6.0.3",
     "tslibVersion": "2.8.1"
   },
   "faviconFiles": [],

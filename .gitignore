@@ -37,3 +37,5 @@ Desktop.ini
 # temp
 *.tmp
 *.temp
+
+/.dumi

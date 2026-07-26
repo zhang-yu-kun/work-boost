@@ -2,102 +2,67 @@
 
 ## 项目概述
 
-这是一个基于 **Dumi + Ant Design 6** 的 React 组件库项目。
+基于 **Dumi + Ant Design 6** 的 React 组件库，需支持**双线独立部署**。
 
-## 技术栈
+## 核心部署目标（关键约束）
 
-- **框架**: React 18 + TypeScript
-- **UI 库**: Ant Design 6
-- **文档工具**: Dumi
-- **构建工具**: Father
-- **代码规范**: ESLint + Prettier + Stylelint
-- **测试**: Jest + @testing-library/react
+本项目必须严格区分以下两种构建形态，且互不污染：
 
-## 项目结构
+1. **文档站点（Docs）**：由 Dumi 驱动，构建为静态 HTML。
+   - **托管平台**：Vercel。
+   - **构建输出目录**：`docs-dist/`。
+   - **构建命令**：`dumi build`（开启 SSG）。
 
-```
-src/
-├── index.ts              # 入口文件
-├── PubForm/              # 表单组件
-├── PubLayout/            # 布局组件
-├── PubLoginForm/         # 登录表单组件
-├── PubSearch/            # 搜索组件
-├── PubStepForm/          # 步骤表单组件
-├── PubTable/             # 表格组件
-└── PubTitle/             # 标题组件
-```
+2. **组件库（Library）**：由 Father 驱动，构建为 Npm 包。
+   - **托管平台**：Npm Registry。
+   - **构建输出目录**：`dist/`（或 `es/`、`lib/`）。
+   - **构建命令**：`father build`。
+
+## 构建模式切换机制
+
+Claude 在生成配置或脚本时，请遵循以下约定：
+- 通过环境变量 **`BUILD_MODE`** 来区分模式。
+- 当 `BUILD_MODE=docs` 或未定义时，Dumi 配置走文档模式（`ssr: {}`）。
+- 当 `BUILD_MODE=lib` 时，Dumi 配置走库模式（`resolve.mode: 'lib'`），此时 Dumi 只负责解析，实际编译由 Father 执行。
+
+## 发包与部署的黑白名单规则
+
+- **Npm 发包**：`package.json` 的 `files` 字段**只允许**包含构建产物目录（如 `dist`、`es`、`lib`、`types`）。必须**排除** `docs/`、`.dumirc.ts`、`src/` 等源码目录。
+- **Vercel 部署**：根目录下的 `vercel.json` 必须指定 `outputDirectory` 为 `docs-dist`，且 `buildCommand` 强制指向 `npm run docs:build`。
 
 ## 开发规范
 
 ### 代码风格
 
-- 使用 TypeScript 严格模式
-- 组件使用函数式组件 + Hooks
-- 样式使用 Less 模块（.module.less）
-- 遵循 Ant Design 6 的设计规范
+- TypeScript 严格模式。
+- 函数式组件 + Hooks。
+- 样式使用 Less 模块（.module.less）。
+- 遵循 Ant Design 6 设计规范。
 
-### 组件开发
+### 组件目录结构
 
-每个组件应包含：
-- `index.tsx` - 组件主文件
-- `index.md` - 组件文档（Dumi 格式）
-- `index.module.less` - 组件样式（如需要）
-- `__tests__/` - 测试文件目录
+每个组件（如 `src/PubForm/`）必须包含：
+- `index.tsx` - 组件源码
+- `index.module.less` - 样式（可选）
+- `__tests__/` - 单元测试
 
 ### 命名规范
 
-- 组件文件夹：PascalCase（如 PubForm）
-- 组件文件：index.tsx
-- 样式文件：index.module.less
-- 文档文件：index.md
-- 测试文件：组件名.test.tsx
+- 组件文件夹：PascalCase（如 `PubForm`）。
+- 文件统一使用 `index` 命名（`index.tsx`, `index.md`）。
 
-### 文档编写
+## 常用脚本约定
 
-使用 Dumi 的 Markdown 格式编写文档，支持：
-- 组件描述
-- 代码示例
-- API 文档
-- 属性说明
+在 `package.json` 中，Claude 需确保以下脚本存在且职责单一：
 
-## 构建和发布
-
-### 开发命令
-
-```bash
-# 启动文档开发服务器
-npm run dev
-
-# 构建组件库
-npm run build
-
-# 构建文档
-npm run docs:build
-
-# 运行测试
-npm run test
-
-# 代码检查
-npm run lint
-```
-
-### 发布流程
-
-1. 运行 `npm run lint` 确保代码规范
-2. 运行 `npm run test` 确保测试通过
-3. 运行 `npm run build` 构建组件库
-4. 更新 package.json 版本号
-5. 运行 `npm publish` 发布
-
-## 注意事项
-
-- 组件应支持 Tree Shaking
-- 确保 TypeScript 类型定义完整
-- 文档应包含完整的 API 说明
-- 测试覆盖率应达到 80% 以上
+- `npm run dev` → 启动 Dumi 开发服务器。
+- `npm run docs:build` → 构建文档到 `docs-dist/`（供 Vercel 使用）。
+- `npm run build` → 执行 `father build`（供 Npm 发布使用）。
+- `npm run docs:build` → 执行 `dumi build`（供 VERCEL 部署使用）。
+- `npm run prepublishOnly` → 发布前自动执行 `npm run build`。
 
 ## 相关文档
 
-- [Dumi 官方文档](https://d.umijs.org/)
-- [Father 官方文档](https://fatherjs.umijs.org/)
-- [Ant Design 6 文档](https://ant.design/)
+- [Dumi](https://d.umijs.org/)
+- [Father](https://fatherjs.umijs.org/)
+- [Ant Design 6](https://ant.design/)

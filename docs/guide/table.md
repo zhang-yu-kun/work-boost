@@ -14,7 +14,7 @@ group:
 
 ### 基础用法
 
-```jsx
+```jsx | pure
 import { PubTable } from 'work-boost';
 import { Button } from 'antd';
 const data = [
@@ -69,7 +69,7 @@ export default () => {
 
 header 部分支持隐藏。如果需要小型表单，size 属性建议使用 small 此字段与 antd 一致。
 
-```jsx
+```jsx | pure
 import { PubTable } from 'work-boost';
 const data = [
   {
@@ -117,7 +117,7 @@ export default () => (
 
 work-boost 提供了多选操作的封装,能更容易理解多选操作。
 
-```jsx
+```jsx | pure
 import { PubTable } from 'work-boost';
 import { useState } from 'react';
 const data = [
