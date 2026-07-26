@@ -1,4 +1,3 @@
-import React from 'react';
 import PubTitle from '..';
 
 export default () => (

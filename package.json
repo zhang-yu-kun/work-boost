@@ -1,25 +1,26 @@
 {
   "name": "work-boost",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "A React component library based on Ant Design 6",
   "license": "MIT",
-  "module": "dist/index.js",
-  "types": "dist/index.d.ts",
-  "files": [
-    "dist"
-  ],
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/work-boost.es.js",
-      "require": "./dist/work-boost.cjs.js"
+      "types": "./dist/cjs/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
     },
     "./antd": {
-      "types": "./dist/antd.d.ts",
-      "import": "./dist/antd.es.js",
-      "require": "./dist/antd.cjs.js"
+      "types": "./dist/cjs/antd.d.ts",
+      "import": "./dist/esm/antd.js",
+      "require": "./dist/cjs/antd.js"
     }
   },
+  "module": "dist/esm/index.js",
+  "types": "dist/cjs/index.d.ts",
+  "files": [
+    "dist",
+    "compiled"
+  ],
   "scripts": {
     "build": "father build",
     "build:watch": "father dev",
@@ -58,10 +59,8 @@
     ]
   },
   "dependencies": {
-    "antd": "^6.5.1",
-    "classnames": "^2.5.1",
-    "react": ">=18.0.0",
-    "react-dom": ">=18.0.0"
+    "@babel/runtime": "^7.26.0",
+    "classnames": "^2.5.1"
   },
   "devDependencies": {
     "@babel/core": "^7.24.0",
@@ -77,6 +76,7 @@
     "@testing-library/react": "^16.3.0",
     "@testing-library/user-event": "^14.6.1",
     "@types/jest": "^29.5.14",
+    "@types/node": "^26.1.1",
     "@types/react": "^18.3.23",
     "@types/react-dom": "^18.3.7",
     "@umijs/lint": "^4.0.0",
@@ -92,10 +92,11 @@
     "prettier-plugin-organize-imports": "^4.0.0",
     "prettier-plugin-packagejson": "^2.2.18",
     "stylelint": "^16.0.0",
-    "typescript": "^6.0.0",
-    "ts-jest": "^29.1.0"
+    "ts-jest": "^29.1.0",
+    "typescript": "^6.0.0"
   },
   "peerDependencies": {
+    "antd": ">=5.0.0",
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0"
   },
@@ -103,6 +104,6 @@
     "access": "public"
   },
   "authors": [
-    "Evans"
+    "feskbrty"
   ]
 }

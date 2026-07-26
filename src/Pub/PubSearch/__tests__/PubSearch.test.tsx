@@ -21,10 +21,10 @@ beforeAll(() => {
 
   // 解决 MessageChannel 问题 (antd 6 需要)
   if (typeof MessageChannel === "undefined") {
-    global.MessageChannel = class MessageChannel {
+    (globalThis as any).MessageChannel = class MessageChannel {
       port1 = { postMessage: jest.fn(), onmessage: null };
       port2 = { postMessage: jest.fn(), onmessage: null };
-    } as any;
+    };
   }
 });
 

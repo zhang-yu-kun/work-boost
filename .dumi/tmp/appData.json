@@ -5,21 +5,19 @@
     "version": "0.6.0",
     "description": "A React component library based on Ant Design 6",
     "license": "MIT",
-    "module": "dist/index.js",
-    "types": "dist/index.d.ts",
-    "files": [
-      "dist"
-    ],
+    "module": "dist/esm/index.js",
+    "types": "dist/cjs/index.d.ts",
+    "files": ["dist", "compiled"],
     "exports": {
       ".": {
-        "types": "./dist/index.d.ts",
-        "import": "./dist/work-boost.es.js",
-        "require": "./dist/work-boost.cjs.js"
+        "types": "./dist/cjs/index.d.ts",
+        "import": "./dist/esm/index.js",
+        "require": "./dist/cjs/index.js"
       },
       "./antd": {
-        "types": "./dist/antd.d.ts",
-        "import": "./dist/antd.es.js",
-        "require": "./dist/antd.cjs.js"
+        "types": "./dist/cjs/antd.d.ts",
+        "import": "./dist/esm/antd.js",
+        "require": "./dist/cjs/antd.js"
       }
     },
     "scripts": {
@@ -38,32 +36,17 @@
       "test": "jest --coverage"
     },
     "commitlint": {
-      "extends": [
-        "@commitlint/config-conventional"
-      ]
+      "extends": ["@commitlint/config-conventional"]
     },
     "lint-staged": {
-      "*.{md,json}": [
-        "prettier --write --no-error-on-unmatched-pattern"
-      ],
-      "*.{css,less}": [
-        "stylelint --fix",
-        "prettier --write"
-      ],
-      "*.{js,jsx}": [
-        "eslint --fix",
-        "prettier --write"
-      ],
-      "*.{ts,tsx}": [
-        "eslint --fix",
-        "prettier --parser=typescript --write"
-      ]
+      "*.{md,json}": ["prettier --write --no-error-on-unmatched-pattern"],
+      "*.{css,less}": ["stylelint --fix", "prettier --write"],
+      "*.{js,jsx}": ["eslint --fix", "prettier --write"],
+      "*.{ts,tsx}": ["eslint --fix", "prettier --parser=typescript --write"]
     },
     "dependencies": {
-      "antd": "^6.5.1",
-      "classnames": "^2.5.1",
-      "react": ">=18.0.0",
-      "react-dom": ">=18.0.0"
+      "@babel/runtime": "^7.26.0",
+      "classnames": "^2.5.1"
     },
     "devDependencies": {
       "@babel/core": "^7.24.0",
@@ -98,15 +81,14 @@
       "ts-jest": "^29.1.0"
     },
     "peerDependencies": {
+      "antd": ">=5.0.0",
       "react": ">=18.0.0",
       "react-dom": ">=18.0.0"
     },
     "publishConfig": {
       "access": "public"
     },
-    "authors": [
-      "Evans"
-    ]
+    "authors": ["Evans"]
   },
   "pkgPath": "D:\\demos\\project\\work-boost\\package.json",
   "plugins": {
@@ -153,9 +135,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "onStart": [
-            2
-          ]
+          "onStart": [5]
         },
         "register": 6
       },
@@ -170,9 +150,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyRoutes": [
-            0
-          ]
+          "modifyRoutes": [0]
         },
         "register": 1
       },
@@ -200,9 +178,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyAppData": [
-            22
-          ]
+          "modifyAppData": [22]
         },
         "register": 31
       },
@@ -230,12 +206,8 @@
       "config": {},
       "time": {
         "hooks": {
-          "onCheckConfig": [
-            0
-          ],
-          "onCheck": [
-            0
-          ]
+          "onCheckConfig": [0],
+          "onCheck": [0]
         },
         "register": 2
       },
@@ -250,9 +222,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "onCheck": [
-            0
-          ]
+          "onCheck": [0]
         },
         "register": 1
       },
@@ -280,9 +250,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyConfig": [
-            0
-          ]
+          "modifyConfig": [0]
         },
         "register": 14
       },
@@ -1149,9 +1117,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "onStart": [
-            1
-          ]
+          "onStart": [1]
         },
         "register": 2
       },
@@ -1166,7 +1132,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
@@ -1205,9 +1171,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "onCheck": [
-            0
-          ]
+          "onCheck": [0]
         },
         "register": 7
       },
@@ -1222,9 +1186,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyAppData": [
-            0
-          ]
+          "modifyAppData": [0]
         },
         "register": 1
       },
@@ -1239,7 +1201,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
@@ -1252,7 +1214,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 4
+        "register": 3
       },
       "enableBy": "config",
       "type": "plugin",
@@ -1265,9 +1227,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "onStart": [
-            1
-          ]
+          "onStart": [1]
         },
         "register": 36
       },
@@ -1319,7 +1279,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 2
       },
       "enableBy": "config",
       "type": "plugin",
@@ -1332,9 +1292,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyConfig": [
-            1
-          ]
+          "modifyConfig": [1]
         },
         "register": 3
       },
@@ -1426,7 +1384,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 3
+        "register": 4
       },
       "enableBy": "config",
       "type": "plugin",
@@ -1579,7 +1537,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 1
+        "register": 2
       },
       "enableBy": "config",
       "type": "plugin",
@@ -1604,9 +1562,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "addOnDemandDeps": [
-            0
-          ]
+          "addOnDemandDeps": [0]
         },
         "register": 1
       },
@@ -1746,9 +1702,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyAppData": [
-            23
-          ]
+          "modifyAppData": [23]
         },
         "register": 86
       },
@@ -1905,7 +1859,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
@@ -2009,7 +1963,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 1
       },
       "enableBy": "register",
       "type": "plugin",
@@ -2048,7 +2002,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 3
+        "register": 2
       },
       "enableBy": "register",
       "type": "plugin",
@@ -2127,9 +2081,7 @@
       "key": "resolve",
       "config": {
         "default": {
-          "docDirs": [
-            "docs"
-          ],
+          "docDirs": ["docs"],
           "atomDirs": [
             {
               "type": "component",
@@ -2151,7 +2103,7 @@
       "config": {},
       "time": {
         "hooks": {},
-        "register": 2
+        "register": 1
       },
       "type": "plugin",
       "path": "D:/demos/project/work-boost/node_modules/dumi/dist/features/autoAlias.js",
@@ -2163,15 +2115,10 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyConfig": [
-            0
-          ],
-          "modifyDefaultConfig": [
-            0
-          ],
-          "onCheck": [
-            2
-          ]
+          "modifyConfig": [0],
+          "modifyDefaultConfig": [0],
+          "modifyDefaultConfig": [0],
+          "onCheck": [2]
         },
         "register": 4
       },
@@ -2213,9 +2160,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyConfig": [
-            0
-          ]
+          "modifyConfig": [0]
         },
         "register": 1
       },
@@ -2230,12 +2175,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyConfig": [
-            0,
-            0,
-            0,
-            1
-          ]
+          "modifyConfig": [0, 0, 0, 1]
         },
         "register": 29
       },
@@ -2250,15 +2190,9 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyDefaultConfig": [
-            0
-          ],
-          "addLayouts": [
-            0
-          ],
-          "modifyRoutes": [
-            6
-          ]
+          "modifyDefaultConfig": [0],
+          "addLayouts": [0],
+          "modifyRoutes": [6]
         },
         "register": 9
       },
@@ -2273,9 +2207,7 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyRoutes": [
-            0
-          ]
+          "modifyRoutes": [0]
         },
         "register": 3
       },
@@ -2290,12 +2222,8 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyConfig": [
-            0
-          ],
-          "modifyRoutes": [
-            1
-          ]
+          "modifyConfig": [0],
+          "modifyRoutes": [1]
         },
         "register": 1
       },
@@ -2310,13 +2238,8 @@
       "config": {},
       "time": {
         "hooks": {
-          "modifyConfig": [
-            0
-          ],
-          "modifyAppData": [
-            0,
-            3
-          ]
+          "modifyConfig": [0],
+          "modifyAppData": [0, 3]
         },
         "register": 41
       },
@@ -2339,12 +2262,8 @@
       },
       "time": {
         "hooks": {
-          "modifyConfig": [
-            0
-          ],
-          "onCheck": [
-            1
-          ]
+          "modifyConfig": [0],
+          "onCheck": [1]
         },
         "register": 2
       },
@@ -2432,7 +2351,7 @@
     }
   },
   "presets": [],
-  "name": "dev",
+  "name": "setup",
   "args": {
     "_": []
   },
@@ -2558,9 +2477,7 @@
       "editLink": "https://github.com/your-username/work-boost/edit/master/docs/"
     },
     "resolve": {
-      "docDirs": [
-        "docs"
-      ],
+      "docDirs": ["docs"],
       "atomDirs": [
         {
           "type": "component",
@@ -2579,9 +2496,7 @@
     ],
     "conventionRoutes": {
       "base": "D:\\demos\\project\\work-boost\\.dumi\\pages",
-      "exclude": [
-        {}
-      ]
+      "exclude": [{}]
     },
     "hash": true,
     "exportStatic": {},
@@ -2746,8 +2661,5 @@
     "tslibVersion": "2.8.1"
   },
   "faviconFiles": [],
-  "port": 8000,
-  "host": "0.0.0.0",
-  "ip": "10.38.156.42",
   "_2LevelNavAvailable": true
 }
